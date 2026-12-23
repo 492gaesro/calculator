@@ -1,0 +1,12 @@
+{
+  "name": "calc",
+  "version": "1.0.0",
+  "description": "Scientific and graphing calculator",
+  "private": true,
+  "scripts": {
+    "dist": "neu update && neu build --embed-resources"
+  },
+  "devDependencies": {
+    "@neutralinojs/neu": "^11.3.1"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "https://raw.githubusercontent.com/neutralinojs/neutralinojs/main/schemas/neutralino.config.schema.json",
+  "applicationId": "com.personal.calc",
+  "applicationName": "Calc",
+  "applicationIcon": "build/icon.png",
+  "version": "1.0.0",
+  "description": "Scientific and graphing calculator",
+  "defaultMode": "window",
+  "port": 47123,
+  "documentRoot": "/web/",
+  "url": "/",
+  "enableServer": true,
+  "enableNativeAPI": false,
+  "tokenSecurity": "one-time",
+  "logging": {
+    "enabled": false,
+    "writeToLogFile": false
+  },
+  "modes": {
+    "window": {
+      "title": "Calc",
+      "width": 1100,
+      "height": 780,
+      "minWidth": 400,
+      "minHeight": 560,
+      "center": true,
+      "fullScreen": false,
+      "alwaysOnTop": false,
+      "icon": "/build/icon.png",
+      "enableInspector": false,
+      "borderless": false,
+      "maximize": false,
+      "hidden": false,
+      "resizable": true,
+      "exitProcessOnClose": true
+    }
+  },
+  "cli": {
+    "binaryName": "Calc",
+    "resourcesPath": "/web/",
+    "extensionsPath": "/extensions/",
+    "binaryVersion": "6.11.0",
+    "clientVersion": "6.11.0"
+  }
+}
